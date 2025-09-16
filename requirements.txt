@@ -1,0 +1,8 @@
+panel
+folium
+pandas
+geopandas
+requests
+pycountry
+bokeh
+ipython
